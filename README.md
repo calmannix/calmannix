@@ -18,9 +18,6 @@ By day I'm PM at [MoreHarvest](https://moreharvest.com), a fintech startup build
 
 ## 🛠️ What I'm building
 
-**[Riri (日日)](https://github.com/calmannix/chinese-flashcards)**
-Spaced repetition flashcard app for Traditional Chinese with radical decomposition and progress tracking. Built to learn Mandarin while living in Taipei.
-
 **[flowforge](https://github.com/calmannix/flowforge)**
 Turns Mermaid diagrams into print-ready PDFs. Built because no good tool existed.
 
